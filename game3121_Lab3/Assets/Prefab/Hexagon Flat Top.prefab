@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 5294222028603485360}
   - component: {fileID: 8195962345657823041}
   - component: {fileID: 5665965147627522789}
+  - component: {fileID: 446236870022704559}
   m_Layer: 0
   m_Name: Hexagon Flat Top
   m_TagString: Obstacle
@@ -85,7 +86,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -712631045867808456, guid: b670ab75dde984907b8570040daa08c5, type: 3}
+  m_Sprite: {fileID: 126426177, guid: c1bceb548365cc147a85037cb203e200, type: 3}
   m_Color: {r: 1, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -160,7 +161,7 @@ PolygonCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 0.8828125}
+    oldSize: {x: 1.024, y: 1.024}
     newSize: {x: 1, y: 0.8828125}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -168,12 +169,39 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.25, y: 0.43359375}
-      - {x: -0.5, y: 0}
-      - {x: -0.25, y: -0.43359375}
-      - {x: 0.25, y: -0.43359375}
-      - {x: 0.5, y: 0}
-      - {x: 0.25, y: 0.43359375}
+    - - {x: 0.15793645, y: 0.23036996}
+      - {x: 0.08920483, y: 0.2674918}
+      - {x: 0.010292418, y: 0.42636478}
+      - {x: -0.013990656, y: 0.41975033}
+      - {x: -0.07617188, y: 0.26839042}
+      - {x: -0.14363608, y: 0.24282892}
+      - {x: -0.30674803, y: 0.30071327}
+      - {x: -0.3254396, y: 0.2747337}
+      - {x: -0.25474617, y: 0.12324735}
+      - {x: -0.278231, y: 0.06061793}
+      - {x: -0.42281222, y: -0.012624103}
+      - {x: -0.4057574, y: -0.041028082}
+      - {x: -0.27518874, y: -0.09446898}
+      - {x: -0.2476696, y: -0.15714379}
+      - {x: -0.31247914, y: -0.29573005}
+      - {x: -0.29519513, y: -0.31694987}
+      - {x: -0.1441877, y: -0.26016024}
+      - {x: -0.07182579, y: -0.2888993}
+      - {x: -0.0015887972, y: -0.4332901}
+      - {x: 0.026598308, y: -0.4249019}
+      - {x: 0.08200047, y: -0.29401603}
+      - {x: 0.14890562, y: -0.25915623}
+      - {x: 0.30619076, y: -0.31536502}
+      - {x: 0.3152976, y: -0.31539327}
+      - {x: 0.3171944, y: -0.30533218}
+      - {x: 0.2587602, y: -0.15525164}
+      - {x: 0.27805457, y: -0.10951861}
+      - {x: 0.42599168, y: -0.019442394}
+      - {x: 0.42439044, y: -0.0038077729}
+      - {x: 0.27612236, y: 0.06644568}
+      - {x: 0.25804055, y: 0.10823551}
+      - {x: 0.3306293, y: 0.2745383}
+      - {x: 0.31332535, y: 0.29679403}
   m_UseDelaunayMesh: 1
 --- !u!114 &8195962345657823041
 MonoBehaviour:
@@ -212,3 +240,25 @@ MonoBehaviour:
   dangerDistance: 1
   slowBeepSpeed: 1
   fastBeepSpeed: 0.15
+--- !u!95 &446236870022704559
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1215103704363310790}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7a38d4cb6b9f8f74f8415dee7819a800, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

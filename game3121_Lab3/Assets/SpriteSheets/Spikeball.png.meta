@@ -1,0 +1,415 @@
+fileFormatVersion: 2
+guid: c1bceb548365cc147a85037cb203e200
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5840608816759751320
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_0
+  - first:
+      213: 7412450582770323974
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_1
+  - first:
+      213: -8651763169408641124
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_2
+  - first:
+      213: -2934169020660097961
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_3
+  - first:
+      213: 4021986719465362001
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_4
+  - first:
+      213: -4668787846386928584
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_5
+  - first:
+      213: 4908906749815919740
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_6
+  - first:
+      213: -7229219371109161660
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_7
+  - first:
+      213: -2583353649853418881
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_8
+  - first:
+      213: 4890226183550135050
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_9
+  - first:
+      213: 4537478617268430253
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_10
+  - first:
+      213: -2699722566729799549
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_11
+  - first:
+      213: -3982290392192353387
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_12
+  - first:
+      213: 2852567449973540586
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_13
+  - first:
+      213: 1011580529161584485
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_14
+  - first:
+      213: -3172577704130743228
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_15
+  - first:
+      213: -8812063427502395695
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_16
+  - first:
+      213: -478751296050688331
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_17
+  - first:
+      213: 8375889608291623681
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_18
+  - first:
+      213: 4102839400587391819
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_19
+  - first:
+      213: -6370669659449821250
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_20
+  - first:
+      213: -2711178724673829820
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_21
+  - first:
+      213: 5603017552345455999
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_22
+  - first:
+      213: 8797323447568836418
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_23
+  - first:
+      213: 731069507371723296
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_24
+  - first:
+      213: -4388706196323356615
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_25
+  - first:
+      213: -4312742362970910869
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_26
+  - first:
+      213: -1207425947102480950
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_27
+  - first:
+      213: 910541732283486004
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_28
+  - first:
+      213: -7816393579431969959
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_29
+  - first:
+      213: 13318647216608861
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_30
+  - first:
+      213: 5231548760248702520
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_31
+  - first:
+      213: 8714522611462953827
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_32
+  - first:
+      213: 4964647390548746571
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_33
+  - first:
+      213: 485070090832946633
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_34
+  - first:
+      213: -7184534180597827682
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_35
+  - first:
+      213: -1348258654688413362
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_36
+  - first:
+      213: 5962017864669924362
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_37
+  - first:
+      213: -6816772323238563461
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_38
+  - first:
+      213: 1918514774246158446
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_39
+  - first:
+      213: 7913501239946900507
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_40
+  - first:
+      213: 2589469755853158762
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_41
+  - first:
+      213: -3007656119413323327
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_42
+  - first:
+      213: 9047045744688481875
+    second: ChatGPT Image Dec 3, 2026, 10_17_45 PM_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 500
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spikeball_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd944735f400ef49b06f7c0f50082ca
+      internalID: 126426177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spikeball_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe938504d902a84f850582bcf07f652
+      internalID: 1970247890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spikeball_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a995ee73532f322418c4f106305d1d2d
+      internalID: -1556707727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spikeball_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95807c436bc10a145a6f99f944242f06
+      internalID: -1595325234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spikeball_4
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552eebadf01a7194d81810c6b918aef5
+      internalID: -1862796716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spikeball_5
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdb253af820bc2a4d95b59c29489c9af
+      internalID: -454033060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: df684a3a58b6fd4499c959885eaf73dd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":2.0},"gridSpriteSize":{"x":512.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Spikeball_0: 126426177
+      Spikeball_1: 1970247890
+      Spikeball_2: -1556707727
+      Spikeball_3: -1595325234
+      Spikeball_4: -1862796716
+      Spikeball_5: -454033060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
