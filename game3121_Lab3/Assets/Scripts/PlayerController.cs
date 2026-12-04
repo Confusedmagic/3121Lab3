@@ -11,6 +11,7 @@ public class PlayerController : MonoBehaviour
     public GameObject deathEffect;
     public GameObject gameOverUI;
     public ScoreManager scoreManager;
+    public GameObject deathVFXPrefab;
 
     private Rigidbody2D rb;
     private Camera mainCamera;
@@ -120,14 +121,29 @@ public class PlayerController : MonoBehaviour
             scoreManager.EndRun();
         }
 
-        // Play death particle effect
-        if (deathEffect != null)
+        // Stop the player's trail so it does not linger on the death screen.
+        foreach (ParticleSystem trail in GetComponentsInChildren<ParticleSystem>())
         {
-            Instantiate(
-                deathEffect,
-                transform.position,
-                Quaternion.identity
-            );
+            trail.Stop(false, ParticleSystemStopBehavior.StopEmittingAndClear);
+        }
+
+        // Prefer the new death VFX prefab; keep the old field as a fallback.
+        GameObject prefab = deathVFXPrefab != null ? deathVFXPrefab : deathEffect;
+        if (prefab != null)
+        {
+            GameObject effect = Instantiate(prefab, transform.position,
+                                            Quaternion.identity);
+
+            // GameOver pauses time, so the explosion must use unscaled time.
+            foreach (ParticleSystem particles in effect.GetComponentsInChildren<ParticleSystem>())
+            {
+                var main = particles.main;
+                main.useUnscaledTime = true;
+                particles.Play(false);
+            }
+
+            // Clean up even while Time.timeScale is zero.
+            StartCoroutine(CleanupDeathVFX(effect));
         }
 
         StartCoroutine(GameOver());
@@ -135,6 +151,14 @@ public class PlayerController : MonoBehaviour
 
 
 
+
+
+    IEnumerator CleanupDeathVFX(GameObject effect)
+    {
+        yield return new WaitForSecondsRealtime(2f);
+        if (effect != null)
+            Destroy(effect);
+    }
 
 
     IEnumerator GameOver()
